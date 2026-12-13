@@ -6,7 +6,7 @@ Boa comida. Boa música. Boa vibe.
 O painel reúne, por seção, dicas práticas e prompts prontos para criar os materiais do espaço com ferramentas de IA.
 
 ## Seções
-- **Comunicação:** Fachada, Parede instagramável, Banners físicos, Instagram e WhatsApp
+- **Comunicação:** Fachada, Parede instagramável, Banners físicos, Windflag, Instagram e WhatsApp
 - **Em breve:** Marca, Cardápio, Ambiente e decoração, Música ao vivo, Eventos
 
 ## Como abrir
